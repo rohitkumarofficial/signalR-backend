@@ -1,0 +1,6 @@
+@SignalRDemo.API_HostAddress = http://localhost:5022
+
+GET {{SignalRDemo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

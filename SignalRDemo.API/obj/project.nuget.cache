@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "vYLJTJAEiOk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rohit\\code\\signalR\\SignalRDemo.API\\SignalRDemo.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rohit\\.nuget\\packages\\microsoft.aspnetcore.signalr\\1.2.11\\microsoft.aspnetcore.signalr.1.2.11.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.SignalR will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\rohit\\code\\signalR\\SignalRDemo.API\\SignalRDemo.API.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\rohit\\code\\signalR\\SignalRDemo.API\\SignalRDemo.API.csproj",
+      "libraryId": "Microsoft.AspNetCore.SignalR",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
