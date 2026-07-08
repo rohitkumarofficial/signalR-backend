@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SignalRDemo.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f171dfad1ad977e8879ec54cbefb06d5ceb4bc8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("SignalRDemo.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SignalRDemo.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
